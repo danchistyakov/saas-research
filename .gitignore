@@ -1,1 +1,7 @@
 .idea
+.DS_Store
+research/*/pipeline_summary.json
+research/*/next_round_hints.json
+research/*/arbiter_input.json
+research/__pycache__/
+research/*/__pycache__/

@@ -1,0 +1,250 @@
+{
+  "created_at": "2026-04-23",
+  "pipeline_summary": {
+    "total": {
+      "GO": 0,
+      "CONDITIONAL": 0,
+      "NO-GO": 8
+    },
+    "by_round": {
+      "1": {
+        "GO": 0,
+        "CONDITIONAL": 0,
+        "NO-GO": 6,
+        "niches": 6
+      },
+      "2": {
+        "GO": 0,
+        "CONDITIONAL": 0,
+        "NO-GO": 2,
+        "niches": 2
+      }
+    },
+    "current_round": 2
+  },
+  "verdicts": [
+    {
+      "niche_id": "niche_05",
+      "niche_name": "Автоответы на отзывы WB/Ozon",
+      "verdict": "NO-GO",
+      "round": 1,
+      "weighted_score": 4.5,
+      "optimist_score": 8.2,
+      "optimist_verdict": "STRONG",
+      "optimist_confidence": "HIGH",
+      "skeptic_risk_score": 9.2,
+      "skeptic_verdict": "FATAL",
+      "skeptic_confidence": "HIGH",
+      "fatal_issues": [
+        "WB и Ozon запустили встроенные AI-автоответы в Q1 2026 — ниша убита платформами"
+      ],
+      "key_risks": [
+        "MPSTATS и MarketGuru добавили автоответы бесплатно в бандл",
+        "API-риск 10/10 — один апдейт закрывает продукт",
+        "Payback >22 мес"
+      ],
+      "key_opportunities": [
+        "Острая боль (штрафы 50k руб), но боль решена самим маркетплейсом"
+      ],
+      "reasoning": "Оптимист видит острую боль и высокий WTP, но скептик подтвердил через WebSearch: WB встроил AI-автоответчик в Q1 2026, Ozon сделал то же самое. Платформенный kill — автоматический NO-GO по CLAUDE.md (монополия).",
+      "action_for_founder": "Ниша закрыта. Не входить."
+    },
+    {
+      "niche_id": "niche_07",
+      "niche_name": "Еженедельные отчёты по рекламе для digital-агентств",
+      "verdict": "NO-GO",
+      "round": 1,
+      "weighted_score": 3.51,
+      "optimist_score": 6.8,
+      "optimist_verdict": "MODERATE",
+      "optimist_confidence": "MEDIUM",
+      "skeptic_risk_score": 8.8,
+      "skeptic_verdict": "FATAL",
+      "skeptic_confidence": "HIGH",
+      "fatal_issues": [
+        "Яндекс Мастер отчётов (бесплатно) + Roistat (бренд, от 7300 руб/мес) зажимают рынок с двух сторон"
+      ],
+      "key_risks": [
+        "Агентства уже выбрали Roistat/DataFan",
+        "Meta API нелегитимен для РФ",
+        "Payback 50+ мес"
+      ],
+      "key_opportunities": [
+        "White-label + AI-инсайты — теоретическое окно"
+      ],
+      "reasoning": "Яндекс даёт Мастер отчётов бесплатно, Roistat занял mid/enterprise. Соло-фаундеру нет точки входа с 50k руб рекламного бюджета.",
+      "action_for_founder": "Ниша закрыта. Не входить."
+    },
+    {
+      "niche_id": "niche_08",
+      "niche_name": "Цифровая диагностика и фото-отчёт для автосервисов",
+      "verdict": "NO-GO",
+      "round": 1,
+      "weighted_score": 4.52,
+      "optimist_score": 7.4,
+      "optimist_verdict": "MODERATE",
+      "optimist_confidence": "MEDIUM",
+      "skeptic_risk_score": 7.5,
+      "skeptic_verdict": "FATAL",
+      "skeptic_confidence": "HIGH",
+      "fatal_issues": [
+        "YCLIENTS — VC-funded игрок с 55k+ клиентами, включает авто-вертикаль (автоматический reject по CLAUDE.md)"
+      ],
+      "key_risks": [
+        "Целевая аудитория (мелкие СТО) консервативна, использует блокнот",
+        "Mobile-first UX — 6+ мес разработки соло",
+        "152-ФЗ + 54-ФЗ compliance"
+      ],
+      "key_opportunities": [
+        "30k+ СТО в РФ, trust-angle уникален, чек поднимаем до 4500 руб"
+      ],
+      "reasoning": "Оптимист видит рыночный размер и trust-angle, но YCLIENTS — VC-funded с 55k клиентами — автоматический reject по CLAUDE.md. Даже если выделить узкий сегмент, мелкие СТО не конвертируются.",
+      "action_for_founder": "Ниша закрыта. Не входить."
+    },
+    {
+      "niche_id": "niche_09",
+      "niche_name": "Синхронизация остатков WB/Ozon/Я.Маркет",
+      "verdict": "NO-GO",
+      "round": 1,
+      "weighted_score": 3.72,
+      "optimist_score": 7.6,
+      "optimist_verdict": "MODERATE",
+      "optimist_confidence": "MEDIUM",
+      "skeptic_risk_score": 9.0,
+      "skeptic_verdict": "FATAL",
+      "skeptic_confidence": "HIGH",
+      "fatal_issues": [
+        "МойСклад (>5M MRR) встроил синк из коробки",
+        "Точка Банк даёт сервис бесплатно клиентам РКО — структурный убийца"
+      ],
+      "key_risks": [
+        "Баг синка = штраф селлеру 35% + гражданский иск (liability риск)",
+        "API WB/Ozon нестабильны",
+        "Payback 24+ мес"
+      ],
+      "key_opportunities": [
+        "Острая боль (штраф 35%), высокий WTP"
+      ],
+      "reasoning": "Боль настоящая, но рынок покрыт на 3 уровнях. Точка Банк раздаёт бесплатно миллионам ИП как бандл к РКО — структурная конкуренция убивает unit-экономику для соло.",
+      "action_for_founder": "Ниша закрыта. Не входить."
+    },
+    {
+      "niche_id": "niche_10",
+      "niche_name": "Instagram DM-to-booking для онлайн-коучей (EN)",
+      "verdict": "NO-GO",
+      "round": 1,
+      "weighted_score": 2.21,
+      "optimist_score": 6.5,
+      "optimist_verdict": "WEAK",
+      "optimist_confidence": "LOW",
+      "skeptic_risk_score": 9.5,
+      "skeptic_verdict": "FATAL",
+      "skeptic_confidence": "HIGH",
+      "fatal_issues": [
+        "ManyChat ($50M+ VC) доминирует",
+        "Meta API лимит 200 DM/час (96% cut 2024)",
+        "RU-founder: Stripe недоступен, OFAC-риски"
+      ],
+      "key_risks": [
+        "Payback 40+ мес",
+        "Meta business verification проблемна для РФ",
+        "Рынок переполнен 5+ зрелыми indie"
+      ],
+      "key_opportunities": [
+        "Вертикальный фокус на коучей потенциально"
+      ],
+      "reasoning": "ManyChat — VC-funded доминант, Meta API технически сломан (200 DM/час лимит), RU-фаундер не может принимать USD через Stripe. Тройной блокер.",
+      "action_for_founder": "Ниша закрыта. Не входить."
+    },
+    {
+      "niche_id": "niche_11",
+      "niche_name": "Синхронизация остатков Etsy/Shopify/eBay для handmade-продавцов (EN)",
+      "verdict": "NO-GO",
+      "round": 1,
+      "weighted_score": 2.63,
+      "optimist_score": 6.7,
+      "optimist_verdict": "WEAK",
+      "optimist_confidence": "LOW",
+      "skeptic_risk_score": 9.0,
+      "skeptic_verdict": "FATAL",
+      "skeptic_confidence": "HIGH",
+      "fatal_issues": [
+        "Shopify Marketplace Connect (бесплатно, нативно) убивает value prop",
+        "6+ зрелых конкурентов в Shopify App Store с тысячами reviews"
+      ],
+      "key_risks": [
+        "RU-founder: US LLC + OFAC + Stripe",
+        "20% комиссия Shopify App Store",
+        "Payback 35+ мес"
+      ],
+      "key_opportunities": [
+        "Органический канал через Shopify App Store"
+      ],
+      "reasoning": "Shopify сам сделал Marketplace Connect бесплатно. Плюс 6+ зрелых инди в том же сторе с историей и reviews. RU-фаундеру нужен US LLC перед первым клиентом.",
+      "action_for_founder": "Ниша закрыта. Не входить."
+    },
+    {
+      "niche_id": "niche_15",
+      "niche_name": "Смета и учёт работ для бригады ремонта квартир",
+      "verdict": "NO-GO",
+      "round": 2,
+      "weighted_score": 4.0,
+      "optimist_score": 8,
+      "optimist_verdict": "STRONG",
+      "optimist_confidence": "HIGH",
+      "skeptic_risk_score": 7,
+      "skeptic_verdict": "FATAL",
+      "skeptic_confidence": "HIGH",
+      "fatal_issues": [
+        "Bitrix24 отраслевое решение 'Ремонт и отделка' + 4 приложения сметы + бесплатный тариф — auto-reject по CLAUDE.md",
+        "1С:УНФ + 1С:Смета с мобильным приложением для рабочих, продают франчайзи по всей РФ за 9900 руб",
+        "Сметтер предлагает бесплатный Base тариф + Team — прямой демпинг по цене для соло-прораба"
+      ],
+      "key_risks": [
+        "Gectaro (1-3M MRR) — SEO-монстр с еженедельным блогом, сам закрывает unmet needs (мобилка, шаблоны смет)",
+        "Churn 30% — прорабы бросают софт через 1-2 месяца, если не покрыто 100% процессов",
+        "Сезонность: декабрь-февраль провал, прорабы режут косты на софт зимой",
+        "SEO сложно: DefSmeta, СметаДома, Smeto.ru держат топ-10 (DR 40-50+); длинный хвост не конвертирует в SaaS",
+        "Рынок переполнен: 7+ прямых конкурентов + 3 enterprise (Bitrix24, 1С, Аспро.Cloud)"
+      ],
+      "key_opportunities": [
+        "Mobile-first для прораба на объекте (акт+подпись+фото чека) — реальная unmet need",
+        "Gectaro 1600 руб/user дорого для бригады 6 человек — есть ценовой угол",
+        "Автогенерация акта КС-2/КС-3 + учёт чеков материалов — не сделано у конкурентов"
+      ],
+      "reasoning": "Математика формально проходит (CAC 4800 ≤ LTV_real/2 7500), но skeptic FATAL — правило 1 из матрицы арбитра срабатывает автоматически. Тройная enterprise-блокировка (Bitrix24 + 1С + бесплатный Сметтер Base) плюс SEO-доминирование Gectaro делают сегмент соло-прораба недостижимым без 6+ месяцев и значительного бюджета. Чек 4500 руб/мес против бесплатных альтернатив — продажа невозможна.",
+      "action_for_founder": "Ниша закрыта. Не входить. Если интерес к вертикали ремонта — смотреть смежное (не смета/CRM), например фотоотчёт для приёмщика работ у заказчика."
+    },
+    {
+      "niche_id": "niche_17",
+      "niche_name": "CRM для частного автопроката (3–15 авто)",
+      "verdict": "NO-GO",
+      "round": 2,
+      "weighted_score": 3.0,
+      "optimist_score": 8,
+      "optimist_verdict": "STRONG",
+      "optimist_confidence": "HIGH",
+      "skeptic_risk_score": 8,
+      "skeptic_verdict": "FATAL",
+      "skeptic_confidence": "HIGH",
+      "fatal_issues": [
+        "Рынок слишком узкий: 500-2000 частных прокатов в РФ в ICP. Теоретический потолок MRR при 100% доле = 225-900k, реалистичный для новичка против RentProg — 135-225k. Цель 500k MRR недостижима",
+        "Bitrix24 уже занял нишу: готовое решение 'Автопрокат' + WS.Автопрокат интеграция + публичные кейсы МойАвто/СИТИДРАЙВ/А-Прокат + партнёрская сеть внедряющих — auto-reject по CLAUDE.md",
+        "Юридические killer-features нереализуемы соло: привязка штрафа ГИБДД к арендатору требует интеграции с ГИС ГМП (нужна аккредитация), мобильный осмотр 360° как доказательство в суде требует ЭП + криптоподписи"
+      ],
+      "key_risks": [
+        "RentProg имеет положительные отзывы, жалобы узкие (мультикасса, онлайн-оплата, ночной саппорт) — всё это RentProg может закрыть за 1-2 квартала как лидер",
+        "CPC 112-140 руб перегрет, аудитория ключей 'crm для автопроката' размывается запросами на аренду авто — реалистичная конверсия 0.5-1% (не 2%)",
+        "Сезонность жёсткая: зимой -40-60% активности, churn удваивается",
+        "152-ФЗ К1 (паспорт + ВУ арендатора) требует регистрации оператора ПДн в РКН"
+      ],
+      "key_opportunities": [
+        "Мультикасса/мультиИП из коробки — закрытая боль RentProg",
+        "Сегмент концентрированный (telegram-чаты, word-of-mouth работает быстро)",
+        "Встроенный эквайринг + СБП + автосписание депозита — закрывает платежи"
+      ],
+      "reasoning": "Математика при оптимистичной конверсии 2% проходит (CAC 5600 ≤ LTV_real/2 11250), но skeptic FATAL — правило 1 срабатывает. Ключевая проблема не CAC, а рыночный потолок: рынок РФ 500-2000 частных прокатов физически не позволяет достичь 500k MRR без 20%+ доли против Bitrix24/RentProg. Плюс юридические ограничения (ГИС ГМП, ЭП для актов) блокируют заявленные killer-features.",
+      "action_for_founder": "Ниша закрыта. Не входить. Рынок слишком мелкий для 500k MRR + юридически нереализуемые заявленные фичи + Bitrix24 уже в нише."
+    }
+  ]
+}

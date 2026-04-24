@@ -1,0 +1,165 @@
+{
+  "niche_id": "niche_26",
+  "competitors": {
+    "list": [
+      {
+        "name": "PrixCut (prixcut.ru)",
+        "url": "https://prixcut.ru/",
+        "type": "indie/bootstrapped (узкий SaaS-калькулятор для менеджера)",
+        "estimated_mrr_range": "200-600k руб",
+        "ad_channels": [
+          "SEO",
+          "Яндекс.Директ (вероятно)"
+        ],
+        "is_active": true,
+        "last_activity": "2025",
+        "organic_strength": "средний",
+        "ads_confirmed": false,
+        "ads_source": "в выдаче — точной рекламы не подтвердил"
+      },
+      {
+        "name": "CUTL (cutl.pro)",
+        "url": "https://cutl.pro/",
+        "type": "indie/bootstrapped SaaS-калькулятор",
+        "estimated_mrr_range": "100-400k руб",
+        "ad_channels": [
+          "SEO",
+          "Яндекс.Директ"
+        ],
+        "is_active": true,
+        "last_activity": "2025",
+        "organic_strength": "средний",
+        "ads_confirmed": true,
+        "ads_source": "в топ выдачи"
+      },
+      {
+        "name": "Any-Cut (any-cut.pro)",
+        "url": "https://any-cut.pro",
+        "type": "indie/bootstrapped",
+        "estimated_mrr_range": "100-400k руб",
+        "ad_channels": [
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2025",
+        "organic_strength": "средний",
+        "ads_confirmed": false,
+        "ads_source": "не подтверждено"
+      },
+      {
+        "name": "Optima-Cut (optima-cut.ru)",
+        "url": "https://optima-cut.ru/",
+        "type": "indie/bootstrapped — автоматизация расчётов и сопровождение заказов",
+        "estimated_mrr_range": "200-800k руб",
+        "ad_channels": [
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2025",
+        "organic_strength": "средний",
+        "ads_confirmed": false,
+        "ads_source": "не подтверждено"
+      },
+      {
+        "name": "CUTDETAL (cutdetal.ru)",
+        "url": "https://cutdetal.ru/",
+        "type": "indie (калькулятор + маркетплейс заказов)",
+        "estimated_mrr_range": "n/a (гибридная модель)",
+        "ad_channels": [
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2025",
+        "organic_strength": "средний",
+        "ads_confirmed": false,
+        "ads_source": null
+      }
+    ],
+    "top_keywords": [
+      {
+        "query": "программа для лазерной резки цех",
+        "intent": "transactional",
+        "cpc_native": 120,
+        "search_volume": 500,
+        "cpc_google_native": 80
+      },
+      {
+        "query": "калькулятор лазерной резки dxf",
+        "intent": "transactional",
+        "cpc_native": 110,
+        "search_volume": 400,
+        "cpc_google_native": 75
+      },
+      {
+        "query": "prixcut альтернатива",
+        "intent": "brand-alternative",
+        "cpc_native": 140,
+        "search_volume": 80,
+        "cpc_google_native": 95
+      },
+      {
+        "query": "учёт заказов лазерной резки",
+        "intent": "informational",
+        "cpc_native": 95,
+        "search_volume": 250,
+        "cpc_google_native": 65
+      }
+    ]
+  },
+  "validated": {
+    "data_sources_count": 3,
+    "overall_data_quality": "MEDIUM",
+    "websearches_used": 5,
+    "red_flags": [
+      "Вертикаль уже занята: 4-5 bootstrapped indie SaaS (PrixCut, CUTL, Any-Cut, Optima-Cut, CUTDETAL) — все с DXF-калькуляторами и похожим функционалом",
+      "Все существующие решения уже делают то, что описано в nишe: DXF-парсинг, раскладка, генерация КП, учёт заказов",
+      "Клиенты-цехи часто уже используют CypCut/ToolBox как CAM + собственный Excel для расчёта — миграция с рабочего стека болезненна",
+      "Bitrix24/1С покрывают back-office (финансы, склад) — прямой конкуренции с ERP нет, но это уже существующий конкурент Optima-Cut",
+      "Возможная отстройка: мобильный замер/бригада, но у PrixCut есть XLSX-выгрузка, а у Any-Cut — кросс-материал (плазма/гидроабразив)"
+    ],
+    "validated_cpc": {
+      "note": "CPC в норме",
+      "avg_cpc_native": 115
+    },
+    "ecosystem_coverage": {
+      "bitrix24": {
+        "covers": false,
+        "source": "прямого отраслевого решения 'лазерная резка' в маркетплейсе Bitrix24 не нашёл; 1С-Битрикс — это CMS сайта, не CRM-вертикаль"
+      },
+      "one_c_franchise": {
+        "covers": false,
+        "source": "1С:УПП для металлообработки есть, но это для крупных заводов, не для малого цеха"
+      },
+      "yclients": {
+        "covers": false,
+        "source": "нерелевантен"
+      },
+      "amo_other": {
+        "covers": false,
+        "source": "прямой вертикали нет"
+      },
+      "verdict": "partial",
+      "note": "Ecosystem формально чист, но bootstrapped indie слот занят 4-5 игроками"
+    },
+    "market_ceiling": {
+      "estimated_icp_count_ru": 6000,
+      "estimation_method": "ОКВЭД 25.61 действующих ~4257 + ОКВЭД 25.62 (механическая обработка) ~13 тыс, из которых доля цехов с лазерной/плазменной резкой оценочно 30-40% = 5-7 тыс",
+      "sources": [
+        "companies.rbc.ru/okved/25.61/",
+        "rusprofile.ru/codes/256200"
+      ],
+      "passes_5k_threshold": true,
+      "note": "Формально проходит порог. Рынок достаточный, но уже поделён между 4-5 SaaS"
+    },
+    "seo_audit": {
+      "difficulty": "medium",
+      "organic_strength_top_competitor": "PrixCut доминирует в SEO, но длинный хвост свободен",
+      "long_tail_opportunity": true,
+      "long_tail_example": "'учёт заказов лазерной резки' — пока не занят полноценным SaaS",
+      "notes": "Ниша остаётся достижимой при очень сильной отстройке (например, мобильный клиентский портал с готовыми КП)"
+    },
+    "data_age_months": 1
+  },
+  "market": "ru",
+  "currency": "RUB"
+}

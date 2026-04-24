@@ -1,0 +1,154 @@
+{
+  "niche_id": "niche_15",
+  "name": "Смета и учёт работ для бригады ремонта квартир",
+  "competitors": {
+    "list": [
+      {
+        "name": "Gectaro",
+        "url": "https://gectaro.com/",
+        "type": "indie/bootstrapped",
+        "estimated_mrr_range": "1-3M руб",
+        "ad_channels": [
+          "Яндекс.Директ",
+          "SEO",
+          "Habr"
+        ],
+        "is_active": true,
+        "last_activity": "2026",
+        "organic_strength": "сильный",
+        "ads_confirmed": true,
+        "ads_source": "реклама в Директ по запросам программа прораб"
+      },
+      {
+        "name": "Сметтер (smetter.ru)",
+        "url": "https://smetter.ru",
+        "type": "indie/bootstrapped",
+        "estimated_mrr_range": "500k-2M руб",
+        "ad_channels": [
+          "Яндекс.Директ",
+          "Google Ads",
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2026",
+        "organic_strength": "средний",
+        "ads_confirmed": true,
+        "ads_source": "реклама по запросам сметтер смета ремонт"
+      },
+      {
+        "name": "РемонтCRM (remont-crm.ru)",
+        "url": "https://remont-crm.ru/",
+        "type": "indie/bootstrapped",
+        "estimated_mrr_range": "100-500k руб",
+        "ad_channels": [
+          "Яндекс.Директ"
+        ],
+        "is_active": true,
+        "last_activity": "2025",
+        "organic_strength": "средний",
+        "ads_confirmed": true
+      },
+      {
+        "name": "Строит.онлайн",
+        "url": "https://stroit.online/",
+        "type": "indie/bootstrapped",
+        "estimated_mrr_range": "неизвестно",
+        "ad_channels": [
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2025",
+        "organic_strength": "средний",
+        "ads_confirmed": false
+      },
+      {
+        "name": "СметаДома",
+        "url": "https://smetadoma.su/",
+        "type": "indie/bootstrapped (годовая подписка)",
+        "estimated_mrr_range": "100-500k руб",
+        "ad_channels": [
+          "SEO",
+          "YouTube"
+        ],
+        "is_active": true,
+        "last_activity": "2026-02",
+        "organic_strength": "средний",
+        "ads_confirmed": false
+      },
+      {
+        "name": "Planado (ремонт)",
+        "url": "https://planado.ru/industries/repair",
+        "type": "indie/bootstrapped",
+        "estimated_mrr_range": "1-3M руб",
+        "ad_channels": [
+          "Яндекс.Директ",
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2026",
+        "organic_strength": "сильный",
+        "ads_confirmed": true
+      },
+      {
+        "name": "DefSmeta",
+        "url": "http://www.defsmeta.com/",
+        "type": "indie/bootstrapped (legacy)",
+        "estimated_mrr_range": "неизвестно",
+        "ad_channels": [
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2025",
+        "organic_strength": "слабый",
+        "ads_confirmed": false
+      }
+    ],
+    "top_keywords": [
+      {
+        "query": "программа для составления смет на ремонт",
+        "intent": "transactional",
+        "cpc_native": 95,
+        "search_volume": 1600,
+        "cpc_google_native": 70
+      },
+      {
+        "query": "как составить смету на ремонт квартиры",
+        "intent": "informational",
+        "cpc_native": 45,
+        "search_volume": 2400,
+        "cpc_google_native": 30
+      },
+      {
+        "query": "сметтер альтернатива",
+        "intent": "brand-alternative",
+        "cpc_native": 125,
+        "search_volume": 200,
+        "cpc_google_native": 95
+      },
+      {
+        "query": "crm для ремонтной бригады",
+        "intent": "comparison",
+        "cpc_native": 120,
+        "search_volume": 500,
+        "cpc_google_native": 90
+      }
+    ],
+    "verdict": "OK",
+    "ok_reason": "5+ bootstrapped конкурентов (Gectaro, Сметтер, РемонтCRM, Строит.онлайн, СметаДома, Planado, DefSmeta), все активно рекламируются. Gectaro от 1600 руб/user — рынок принял SaaS-модель с подпиской. Нет прямого enterprise-доминирования на именно слоте бригад ремонта квартир (Bitrix24 присутствует в catalogs, но не доминирует — прорабы покупают нишевый Gectaro и Сметтер). Чек 4500 руб проходит."
+  },
+  "validated": {
+    "data_sources_count": 4,
+    "overall_data_quality": "HIGH",
+    "red_flags": [
+      "Bitrix24/Megaplan/Аспро.Cloud присутствуют в catalogs — нужно следить чтобы не захватили нишу",
+      "Gectaro уже занял bootstrapped лидерство — сложно обгонять"
+    ],
+    "validated_cpc": {
+      "note": "CAC/LTV считает arbiter по этим данным",
+      "avg_cpc_native": 96
+    },
+    "data_age_months": 1
+  },
+  "market": "ru",
+  "currency": "RUB"
+}

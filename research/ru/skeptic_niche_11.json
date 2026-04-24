@@ -1,0 +1,56 @@
+{
+  "niche_id": "niche_11",
+  "niche_name": "Синхронизация остатков Etsy / Shopify / eBay для handmade-продавцов (EN)",
+  "evaluator": "skeptic",
+  "overall_risk_score": 9.0,
+  "hidden_giants": {
+    "found": true,
+    "details": "CRITICAL: Shopify App Store уже имеет 6+ зрелых inventory sync приложений: DPL, CedCommerce, QuickSync, shopUpz, Sumtracker, Shuttle, ShopList. Shopify официально продвигает собственный 'Marketplace Connect' (бесплатно) для импорта в Etsy/Amazon/eBay — это убийца всей ниши на уровне платформы. Craftybase ($20-50k MRR), Sumtracker ($10-30k MRR) уже mid-market. Рынок EN handmade полностью покрыт. Скрытых игроков нет — проблема в том, что их слишком много открыто.",
+    "search_queries_used": [
+      "Shopify native Etsy inventory sync app store 2026"
+    ]
+  },
+  "platform_dependency_risk": {
+    "score": 10,
+    "reasoning": "Тройная зависимость: Etsy API (часто урезает лимиты, ручная модерация app), Shopify App Store (20% комиссия + строгая review), eBay API (complex auth). Etsy известен 'unresponsive support' — сами клиенты жалуются. Любой из трёх API может измениться и сломать продукт. Shopify Marketplace Connect — прямой конкурент от самой платформы."
+  },
+  "seo_difficulty": {
+    "score": 9,
+    "reasoning": "Shopify App Store — это единственный реальный канал (не Google SEO). В Shopify App Store ранжирование зависит от install count и reviews — у новичка 0, у Craftybase/DPL тысячи. Google Ads $2-3 CPC, органика забита Shopify.com, Craftybase, Sumtracker (все DR 70+). Для соло-фаундера — невозможно."
+  },
+  "downside_scenario": {
+    "conversion_rate": 0.003,
+    "monthly_new_clients": 0.7,
+    "payback_months": 35,
+    "reasoning": "227 кликов × 0.3% = 0.7 клиент × 4500 руб = 3150 руб дохода. После 20% Shopify commission = 2520 руб. CAC 65 000 руб. Payback 35+ мес. Даже при 1 клиенте/мес — 14+ мес."
+  },
+  "tech_complexity": {
+    "score": 8,
+    "blockers": [
+      "Shopify App review: 4-6 недель + требование соответствия Built for Shopify стандартам",
+      "Etsy API: 'старые листинги с blank SKUs' создают синк-проблемы — сложная логика matching продуктов",
+      "eBay API: сложная OAuth и категория-матчинг",
+      "RU-founder платёжные проблемы: Stripe Atlas требует US LLC ($500+ setup), иначе невозможно принимать оплату через Shopify App Store",
+      "Support на английском 24/7 — для соло из РФ timezone проблема"
+    ],
+    "reasoning": "Не столько code, сколько операционная и юридическая сложность для RU-founder."
+  },
+  "copycat_risk": {
+    "score": 8,
+    "reasoning": "Shopify Marketplace Connect бесплатно покрывает 80% use-cases. Любую новую фичу Sumtracker/Craftybase скопируют за квартал. Handmade-seller редко меняет sync tool (high switching cost) — новичку сложно переманить."
+  },
+  "regulatory_risk": {
+    "score": 6,
+    "reasoning": "GDPR (handling EU handmade-seller data), CCPA, Shopify DPA compliance, Etsy API ToS. US sales tax nexus при продаже US-клиентам. Для RU-founder: OFAC-риски + санкционные ограничения + невозможность прямого приёма платежей без US LLC."
+  },
+  "top_risks": [
+    "Shopify Marketplace Connect (бесплатно native) убивает 80% value prop",
+    "6+ зрелых конкурентов в Shopify App Store c 2+ годами history и тысячами reviews",
+    "Payback 35+ мес + 20% комиссия Shopify убивает unit-экономику",
+    "RU-founder: US LLC ($500+) + OFAC + Stripe недоступен = сложный setup перед первым клиентом",
+    "Shopify App Store ранжирование зависит от install count — новичку невозможно пробиться"
+  ],
+  "recommendation": "NO-GO",
+  "confidence": "HIGH",
+  "market": "ru"
+}

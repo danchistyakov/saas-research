@@ -1,0 +1,180 @@
+{
+  "niche_id": "niche_20",
+  "competitors": {
+    "list": [
+      {
+        "name": "Aspiot CRM и Учет для салонов штор",
+        "url": "https://www.aspiot.ru/",
+        "type": "indie/bootstrapped (вертикальный SaaS именно для салонов штор)",
+        "estimated_mrr_range": "500k-2M руб (судя по числу кейсов, обучающим вебинарам и числу филиалов)",
+        "ad_channels": [
+          "SEO (сильный)",
+          "контент-маркетинг (вебинары)",
+          "Яндекс.Директ — не подтверждён"
+        ],
+        "is_active": true,
+        "last_activity": "2025-2026 (обучающие вебинары февраль-март 2025)",
+        "organic_strength": "сильный — монополист по SEO-запросам 'CRM для салона штор'",
+        "ads_confirmed": false,
+        "ads_source": "прямого подтверждения Яндекс.Директ не нашёл; живёт на SEO/обучающих материалах"
+      },
+      {
+        "name": "CURS24",
+        "url": "https://www.curs24.online",
+        "type": "универсальная CRM (не вертикаль)",
+        "estimated_mrr_range": "n/a — универсальный",
+        "ad_channels": [
+          "Яндекс.Директ"
+        ],
+        "is_active": true,
+        "last_activity": "2025",
+        "organic_strength": "средний",
+        "ads_confirmed": true,
+        "ads_source": "в выдаче по запросу 'CRM для салона штор расчёт'"
+      },
+      {
+        "name": "WS.Жалюзи (Workflow Systems)",
+        "url": "https://wfsys.ru/blind/",
+        "type": "legacy-десктоп софт для производства жалюзи (не SaaS подписка)",
+        "estimated_mrr_range": "n/a — boxed/лицензия",
+        "ad_channels": [
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2024",
+        "organic_strength": "средний",
+        "ads_confirmed": false,
+        "ads_source": "не проверено в Директе"
+      },
+      {
+        "name": "PROMA",
+        "url": "не нашёл прямой",
+        "type": "legacy-программа для жалюзи с интеграцией 1С",
+        "estimated_mrr_range": "n/a — boxed",
+        "ad_channels": [
+          "n/a"
+        ],
+        "is_active": true,
+        "last_activity": "unknown",
+        "organic_strength": "слабый",
+        "ads_confirmed": false,
+        "ads_source": null
+      },
+      {
+        "name": "Lambrx (lambrx.ru)",
+        "url": "https://lambrx.ru/",
+        "type": "графический редактор/софт для проектирования жалюзи",
+        "estimated_mrr_range": "n/a — boxed",
+        "ad_channels": [
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "unknown",
+        "organic_strength": "слабый",
+        "ads_confirmed": false,
+        "ads_source": null
+      },
+      {
+        "name": "Аспро.Cloud / Мебельное производство",
+        "url": "https://aspro.cloud/projects/mebelnoe-proizvodstvo/",
+        "type": "mid-market ERP/CRM, не bootstrapped indie",
+        "estimated_mrr_range": "n/a — enterprise-ish",
+        "ad_channels": [
+          "Яндекс.Директ"
+        ],
+        "is_active": true,
+        "last_activity": "2026",
+        "organic_strength": "сильный",
+        "ads_confirmed": true,
+        "ads_source": "активно в Директе по мебельному производству — смежная ниша"
+      }
+    ],
+    "top_keywords": [
+      {
+        "query": "программа для салона штор",
+        "intent": "transactional",
+        "note": "оценка CPC на основе смежных B2B-ниш (CRM для салонов); реального Wordstat не подтвердил",
+        "cpc_native": 100,
+        "search_volume": 600,
+        "cpc_google_native": 70
+      },
+      {
+        "query": "калькулятор жалюзи для салона",
+        "intent": "informational",
+        "cpc_native": 70,
+        "search_volume": 400,
+        "cpc_google_native": 50
+      },
+      {
+        "query": "расчёт рулонных штор для менеджера",
+        "intent": "transactional",
+        "cpc_native": 90,
+        "search_volume": 300,
+        "cpc_google_native": 60
+      },
+      {
+        "query": "aspiot альтернатива",
+        "intent": "brand-alternative",
+        "cpc_native": 130,
+        "search_volume": 150,
+        "cpc_google_native": 90
+      }
+    ]
+  },
+  "validated": {
+    "data_sources_count": 2,
+    "overall_data_quality": "LOW",
+    "websearches_used": 7,
+    "red_flags": [
+      "Менее 5 bootstrapped indie-конкурентов с подтверждённой платной рекламой в Яндекс.Директ. Aspiot — фактически монополист-вертикаль, и он уже собрал SEO-долю рынка.",
+      "Общее число салонов штор в РФ оценочно 3-6 тыс точек (2ГИС показывает десятки на крупный город), порог 5000 на грани",
+      "Рынок узкий: Wordstat по 'программа для салона штор' суммарно в районе 600-1500 в месяц — малый объём семантики",
+      "Aspiot доминирует в SEO и обучении (вебинары 'Салон штор 2.0') — отстройка по функционалу будет крайне сложной",
+      "CPC в среднем 70-130 руб (оценка по смежным B2B-SaaS), но LOW data quality — реальный CPC по узкому ключу может оказаться выше"
+    ],
+    "validated_cpc": {
+      "note": "LOW quality — на узкой вертикали реальный CPC может отличаться ±40%; CAC/LTV считает arbiter",
+      "avg_cpc_native": 95
+    },
+    "ecosystem_coverage": {
+      "bitrix24": {
+        "covers": false,
+        "source": "в отраслевых CRM Bitrix24 нашёл мебельные компании и салоны красоты, но специализированного решения 'салон штор' в маркетплейсе нет; можно закрыть через универсальную мебельную CRM"
+      },
+      "one_c_franchise": {
+        "covers": false,
+        "source": "1С:Салон штор не найден как отдельный продукт; франчайзи внедряют 1С:УНФ адаптированный, но без готовой коробки"
+      },
+      "yclients": {
+        "covers": false,
+        "source": "YCLIENTS — запись клиентов на услуги (салоны красоты); для B2B-производственного салона штор нерелевантен"
+      },
+      "amo_other": {
+        "covers": false,
+        "source": "amoCRM/МойСклад — универсальные, прямой вертикали для штор нет"
+      },
+      "verdict": "partial",
+      "note": "Aspiot уже занял вертикальный слот. Bitrix24/МойСклад покрывают универсально. Пробел — мобильный замер+расчёт на объекте, но Aspiot уже это закрывает."
+    },
+    "market_ceiling": {
+      "estimated_icp_count_ru": 5000,
+      "estimation_method": "2ГИС по 'салон штор и карнизов' показывает сотни точек в городах-миллионниках; экстраполяция на РФ ≈ 3-6 тыс салонов с постоянной производственной активностью. Часть — шоурумы при мебельных центрах без собственного производства.",
+      "sources": [
+        "2gis.ru (поиск 'салон штор и карнизов' по городам)",
+        "dtf.ru/topraiting/3145283 (топ-10 салонов Москвы)"
+      ],
+      "passes_5k_threshold": true,
+      "note": "На грани порога 5000 — узкий рынок. Даже при 20% доле (1000 клиентов × 5500 руб) = 5.5M MRR, теоретически достижимо, но Aspiot уже владеет большой долей."
+    },
+    "seo_audit": {
+      "difficulty": "hard",
+      "organic_strength_top_competitor": "Aspiot — SEO-монополист, у него 10+ лет контент-маркетинга, вебинары, отзывы, база знаний",
+      "long_tail_opportunity": false,
+      "long_tail_example": "'aspiot альтернатива', 'программа для замера штор мобильная' — очень низкая частотность",
+      "notes": "Топ-10 Яндекса по 'программа для салона штор' — сам Aspiot + универсальные CRM (Битрикс, Аспро, МойСклад). Чтобы пробиться — нужен DR 40+ и год активного контента."
+    },
+    "data_age_months": 6
+  },
+  "market": "ru",
+  "currency": "RUB"
+}

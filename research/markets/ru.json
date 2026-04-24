@@ -1,0 +1,44 @@
+{
+  "_doc": "RU-рынок: российский B2B SMB / профессионалы. Валюта RUB. Поиск — Яндекс.Wordstat/Директ, источники — vc.ru/Telegram/форумы. Ecosystem-блокеры — Bitrix24/1С/YCLIENTS/amoCRM. Читается вместе с research/config.shared.json.",
+  "market": "ru",
+  "currency": "RUB",
+  "currency_symbol": "₽",
+  "thresholds": {
+    "min_avg_check": 3500,
+    "min_icp_count": 5000,
+    "narrow_icp": 15000,
+    "max_cpc": 200,
+    "min_search_volume": 1000
+  },
+  "funnel": {
+    "monthly_budget": 50000
+  },
+  "search": {
+    "language": "ru",
+    "volume_tool": "Яндекс.Wordstat",
+    "volume_fallbacks": ["SerpStat RU", "Ahrefs snippets", "количество объявлений в Директе"],
+    "ads_platforms": ["Яндекс.Директ", "Google Ads (RU)", "VK Ads"],
+    "cpc_primary": "yandex"
+  },
+  "ecosystem_blockers": {
+    "_doc": "Игроки, чьи отраслевые решения/маркетплейсы/франчайзи закрывают боль в RU-SMB. Если хоть один покрывает — verdict=blocking.",
+    "list": [
+      {"name": "Bitrix24", "coverage": "Маркетплейс отраслевых решений + CRM/портал"},
+      {"name": "1С (франчайзи: 1С-Рарус, 1С-БИТ, 1С-ВДГБ)", "coverage": "Отраслевые конфигурации 1С:УНФ, типовые модули"},
+      {"name": "YCLIENTS", "coverage": "Запись клиентов, услуги, бьюти/авто/мед"},
+      {"name": "amoCRM", "coverage": "Отраслевые пресеты и интеграторы"},
+      {"name": "Аспро.Cloud", "coverage": "Отраслевые лендинги + подписка"},
+      {"name": "МойСклад", "coverage": "Учёт/торговля SMB"},
+      {"name": "RetailCRM", "coverage": "Розница/e-commerce SMB"},
+      {"name": "HelloClient / Upservice / MegaCRM", "coverage": "Вертикальные мини-CRM с SEO-лендингами"}
+    ]
+  },
+  "marketplace_dependency_blockers": ["WB", "Ozon", "Яндекс.Маркет", "Авито", "HH", "Telegram bots", "VK"],
+  "payment_rails": ["ЮKassa", "CloudPayments", "Tinkoff Kassa", "Robokassa", "Stripe (через US LLC / партнёра)"],
+  "legal_blockers": ["152-ФЗ ПДн-intensive", "финансовая лицензия", "медицина", "работа с детьми", "ГИБДД/ФНС регуляторика"],
+  "customer_voice_sources": {
+    "priority_1": ["vc.ru", "Telegram-чаты по тематике", "профильные форумы (buhonline, klerk, opora.ru, drive2)"],
+    "priority_2": ["комментарии на ProductHunt (если есть RU-аудитория)", "Reddit (только если EN-аудитория пересекается)"],
+    "priority_3": ["G2/Capterra (редко релевантно для RU-SMB)"]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "niche_id": "niche_10",
+  "niche_name": "Instagram DM-to-booking для онлайн-коучей и тренеров (EN)",
+  "evaluator": "optimist",
+  "overall_score": 6.5,
+  "market_potential": {
+    "mrr_100k_achievable": true,
+    "reasoning": "20 коучей × $60 (~5000 руб) = 100k RUB MRR. EN рынок коучей огромный — сотни тысяч solo-коучей с 10k+ подписчиков. Intellicoach, ReplyRush делают $10-50k MRR. Долларовый доход — хедж против волатильности рубля. Upside: чек $99/мес и быстрее масштаб через Product Hunt, Twitter-инфлюенсеров.",
+    "timeline_months": 14
+  },
+  "competitive_window": {
+    "score": 7,
+    "reasoning": "ManyChat — общий инструмент, не заточен под коучей (нужно настраивать флоу руками). Коучи жалуются на 'over-automation backlash'. Окно: AI, который имитирует стиль коуча (fine-tuning на его постах), smart timing (не спамит в 3 утра), встроенный CRM для DM-лидов. Ниша vertical = лучше конверсия рекламы."
+  },
+  "monetization_speed": {
+    "score": 6,
+    "first_paying_customer_weeks": 12,
+    "reasoning": "Коучи активно ищут инструменты, но на EN-рынке нужна репутация. Каналы: Twitter/X cold DM, Product Hunt запуск, партнёрство с микро-инфлюенсерами в coaching-нише (реферальный процент). Lifetime deal на AppSumo для первых 100 клиентов — быстрый cash и соц. доказательство."
+  },
+  "tech_fit": {
+    "score": 7,
+    "reasoning": "Python + Instagram Graph API (через Meta Business). JS frontend. Сложность: Meta Graph API требует App Review, занимает 2-4 недели + business verification. AI на OpenAI/Claude — стандарт. Real-time messaging через webhook. MVP 8-10 недель с учётом Meta approval."
+  },
+  "upside_scenario": {
+    "conversion_rate": 0.015,
+    "monthly_new_clients": 3,
+    "ltv_cac_ratio": 2.6,
+    "reasoning": "178 кликов × 1.5% = 3 клиента/мес с Google Ads. Но 80% трафика на EN-рынке — органика (Twitter, PH, SEO). При успехе PH запуска — 100+ signups за день. LTV $60 × 10 мес = 30 000 руб. CAC = 16 666 руб. LTV/CAC = 1.8 платно, но с органикой истинный CAC падает до 5 000 руб, ratio = 6x."
+  },
+  "organic_growth": {
+    "score": 8,
+    "channels": [
+      "Twitter/X building in public",
+      "Product Hunt запуск",
+      "YouTube-кейсы с конкретными коучами",
+      "AppSumo lifetime deal"
+    ],
+    "reasoning": "EN-рынок SaaS обожает 'building in public'. Коучи сами активны в Twitter — легко заметить. Product Hunt может дать 500+ signups за день запуска. AppSumo — сразу $20-50k cash на запуске. Это те каналы где индие-фаундеры делают $10k MRR за 3-6 мес."
+  },
+  "top_opportunities": [
+    "Fine-tuning AI на постах коуча — уникальность, которую ManyChat не даст",
+    "Vertical focus на коучей = лучше копирайт сайта = выше конверсия рекламы",
+    "AppSumo lifetime deal — быстрый cash и пользовательская база для cold start",
+    "Интеграция с Calendly/Stripe для мгновенного бронирования из DM"
+  ],
+  "recommendation": "CONDITIONAL",
+  "confidence": "LOW",
+  "market": "ru"
+}

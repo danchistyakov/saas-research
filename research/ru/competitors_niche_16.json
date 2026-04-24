@@ -1,0 +1,138 @@
+{
+  "niche_id": "niche_16",
+  "name": "Учёт заказов для химчистки/прачечной",
+  "competitors": {
+    "list": [
+      {
+        "name": "YCLIENTS (dry cleaning)",
+        "url": "https://www.yclients.com/dry_cleaning",
+        "type": "enterprise/ecosystem (AUTO-REJECT TRIGGER)",
+        "estimated_mrr_range": "крупный",
+        "ad_channels": [
+          "Яндекс.Директ",
+          "Яндекс.Бизнес"
+        ],
+        "is_active": true,
+        "last_activity": "2026",
+        "organic_strength": "сильный",
+        "ads_confirmed": true,
+        "ads_source": "нативная интеграция с Яндекс.Бизнес"
+      },
+      {
+        "name": "RO App (laundry)",
+        "url": "https://roapp.io/ru/laundry-and-dry-cleaning-service/",
+        "type": "indie/bootstrapped",
+        "estimated_mrr_range": "неизвестно",
+        "ad_channels": [
+          "SEO",
+          "Яндекс.Директ"
+        ],
+        "is_active": true,
+        "last_activity": "2025",
+        "organic_strength": "средний",
+        "ads_confirmed": true
+      },
+      {
+        "name": "Axle-CRM",
+        "url": "https://axle-crm.com/spheres/drycleaning",
+        "type": "indie/bootstrapped",
+        "estimated_mrr_range": "100-500k руб",
+        "ad_channels": [
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2025",
+        "organic_strength": "слабый",
+        "ads_confirmed": false
+      },
+      {
+        "name": "FriendClient",
+        "url": "https://friendclient.ru/crm/content/programma-dlya-himchistki",
+        "type": "indie/bootstrapped",
+        "estimated_mrr_range": "неизвестно",
+        "ad_channels": [
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2025",
+        "organic_strength": "слабый",
+        "ads_confirmed": false
+      },
+      {
+        "name": "Planado (химчистки)",
+        "url": "https://planado.ru/industries/khimchistki-prahechnye",
+        "type": "indie/bootstrapped",
+        "estimated_mrr_range": "1-3M руб",
+        "ad_channels": [
+          "Яндекс.Директ",
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2026",
+        "organic_strength": "средний",
+        "ads_confirmed": true
+      },
+      {
+        "name": "OvvaClean",
+        "url": "https://ovvaclean.com/",
+        "type": "indie/bootstrapped",
+        "estimated_mrr_range": "неизвестно",
+        "ad_channels": [
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2025",
+        "organic_strength": "слабый",
+        "ads_confirmed": false
+      }
+    ],
+    "top_keywords": [
+      {
+        "query": "программа для химчистки",
+        "intent": "transactional",
+        "cpc_native": 90,
+        "search_volume": 700,
+        "cpc_google_native": 65
+      },
+      {
+        "query": "учет заказов химчистки",
+        "intent": "informational",
+        "cpc_native": 60,
+        "search_volume": 300,
+        "cpc_google_native": 40
+      },
+      {
+        "query": "yclients альтернатива химчистка",
+        "intent": "brand-alternative",
+        "cpc_native": 130,
+        "search_volume": 100,
+        "cpc_google_native": 100
+      },
+      {
+        "query": "crm для прачечной цена",
+        "intent": "comparison",
+        "cpc_native": 110,
+        "search_volume": 400,
+        "cpc_google_native": 80
+      }
+    ],
+    "verdict": "REJECT",
+    "reject_reason": "FATAL: YCLIENTS присутствует как ведущий игрок в нише химчисток (CLAUDE.md auto-reject trigger). YCLIENTS имеет нативную интеграцию с Яндекс.Бизнесом и готовую отраслевую настройку под dry cleaning. Indie конкуренты (Axle-CRM, FriendClient, OvvaClean) слабые и без рекламы. Рынок уже консолидирован вокруг YCLIENTS для записи + бухучёта."
+  },
+  "validated": {
+    "data_sources_count": 3,
+    "overall_data_quality": "HIGH",
+    "red_flags": [
+      "YCLIENTS = auto-reject per CLAUDE.md",
+      "Planado тоже покрывает химчистки через FSM-модель",
+      "Indie игроки слабые (2 из 5 без рекламы)"
+    ],
+    "validated_cpc": {
+      "note": "CAC/LTV не считаем — ниша отклонена по формальному флагу",
+      "avg_cpc_native": 98
+    },
+    "data_age_months": 1
+  },
+  "market": "ru",
+  "currency": "RUB"
+}

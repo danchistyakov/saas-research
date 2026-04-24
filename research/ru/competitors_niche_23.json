@@ -1,0 +1,195 @@
+{
+  "niche_id": "niche_23",
+  "competitors": {
+    "list": [
+      {
+        "name": "ПроМастер",
+        "url": "https://promaster.app/dlya_kogo/programma_dlya_yuvelirnyh_masterskih",
+        "type": "indie/bootstrapped (вертикальная страница под ювелирку)",
+        "estimated_mrr_range": "500k-2M руб",
+        "ad_channels": [
+          "Яндекс.Директ",
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2025",
+        "organic_strength": "сильный",
+        "ads_confirmed": true,
+        "ads_source": "в топ выдачи по 'программа для ювелирной мастерской'"
+      },
+      {
+        "name": "HelloClient",
+        "url": "https://helloclient.by/programma-dlja-juvelirnoj-masterskoj",
+        "type": "mid-market bootstrapped с вертикальным лендингом под ювелирку",
+        "estimated_mrr_range": "1-5M руб",
+        "ad_channels": [
+          "Яндекс.Директ",
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2026",
+        "organic_strength": "сильный — собирает миграции с RemOnline",
+        "ads_confirmed": true,
+        "ads_source": "активные рекламные кампании"
+      },
+      {
+        "name": "RemOnline (RO App)",
+        "url": "https://remonline.app/ru/jewerly-watch-workshop/",
+        "type": "mid-market (Украина, но активно продаёт в RU)",
+        "estimated_mrr_range": "5-15M руб",
+        "ad_channels": [
+          "Яндекс.Директ",
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2026",
+        "organic_strength": "сильный",
+        "ads_confirmed": true,
+        "ads_source": "тариф 19 евро/мес, активно рекламируется"
+      },
+      {
+        "name": "LiveSklad",
+        "url": "https://livesklad.com/crm-for-jewelry-workshop",
+        "type": "mid-market bootstrapped с вертикальным лендингом",
+        "estimated_mrr_range": "1-3M руб",
+        "ad_channels": [
+          "Яндекс.Директ",
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2026",
+        "organic_strength": "сильный",
+        "ads_confirmed": true,
+        "ads_source": "активные рекламные кампании"
+      },
+      {
+        "name": "WireCRM для ремонтных мастерских",
+        "url": "https://wirecrm.com/crm/crm-dlya-remontnoy-masterskoy",
+        "type": "indie/bootstrapped",
+        "estimated_mrr_range": "100-500k руб",
+        "ad_channels": [
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2025",
+        "organic_strength": "средний",
+        "ads_confirmed": false,
+        "ads_source": null
+      },
+      {
+        "name": "ИТ-К: Ювелирная Мастерская",
+        "url": "https://www.it-kostroma.com/soft/jwl_master/",
+        "type": "franchise 1С (boxed)",
+        "estimated_mrr_range": "n/a — лицензии",
+        "ad_channels": [
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2024",
+        "organic_strength": "средний",
+        "ads_confirmed": false,
+        "ads_source": null
+      },
+      {
+        "name": "Адена — CRM на Bitrix24 для ювелирных мастерских",
+        "url": "https://adena.by/otrasli/bitriks24/crm-sistema-dlya-masterskikh-po-remontu-chasov-i-yuvelirnykh-izdeliy/",
+        "type": "Bitrix24 партнёр с вертикальным пресетом",
+        "estimated_mrr_range": "n/a",
+        "ad_channels": [
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2024",
+        "organic_strength": "средний",
+        "ads_confirmed": false,
+        "ads_source": null
+      }
+    ],
+    "top_keywords": [
+      {
+        "query": "программа для ювелирной мастерской",
+        "intent": "transactional",
+        "cpc_native": 140,
+        "search_volume": 400,
+        "cpc_google_native": 95
+      },
+      {
+        "query": "crm для часовой мастерской",
+        "intent": "transactional",
+        "cpc_native": 130,
+        "search_volume": 200,
+        "cpc_google_native": 90
+      },
+      {
+        "query": "учёт ремонта ювелирных изделий",
+        "intent": "informational",
+        "cpc_native": 70,
+        "search_volume": 300,
+        "cpc_google_native": 50
+      },
+      {
+        "query": "промастер альтернатива",
+        "intent": "brand-alternative",
+        "cpc_native": 150,
+        "search_volume": 80,
+        "cpc_google_native": 100
+      }
+    ]
+  },
+  "validated": {
+    "data_sources_count": 3,
+    "overall_data_quality": "MEDIUM",
+    "websearches_used": 4,
+    "red_flags": [
+      "Рынок плотно покрыт универсальными CRM для сервисных центров с вертикальными лендингами под ювелирку: HelloClient, RemOnline, LiveSklad, ПроМастер — 4+ активных игрока с рекламой",
+      "Bitrix24 через партнёра Адена предлагает вертикаль для ювелирных мастерских",
+      "1С:Ювелирная Мастерская (ИТ-Кострома) — коробка для большего сегмента",
+      "Эти игроки НЕ enterprise по выручке, но по насыщенности рынка ниша фактически закрыта",
+      "Отстройка от HelloClient/RemOnline по фичам будет крайне сложна — у них есть и фото, и SMS, и учёт материалов"
+    ],
+    "validated_cpc": {
+      "note": "CPC в допустимом диапазоне",
+      "avg_cpc_native": 125
+    },
+    "ecosystem_coverage": {
+      "bitrix24": {
+        "covers": true,
+        "source": "Адена — партнёр Bitrix24 с вертикальным пресетом под часы/ювелирку"
+      },
+      "one_c_franchise": {
+        "covers": true,
+        "source": "ИТ-К: Ювелирная Мастерская от ИТ-Кострома — типовая конфигурация"
+      },
+      "yclients": {
+        "covers": false,
+        "source": "нерелевантен — B2C-сервисы без записи"
+      },
+      "amo_other": {
+        "covers": false,
+        "source": "прямой вертикали нет"
+      },
+      "verdict": "blocking",
+      "note": "FATAL: вертикаль закрыта 4+ mid-market SaaS (HelloClient, RemOnline, LiveSklad, ПроМастер) + 1С + Bitrix24 партнёр. Прямая конкуренция невозможна для соло-фаундера"
+    },
+    "market_ceiling": {
+      "estimated_icp_count_ru": 4500,
+      "estimation_method": "По отраслевым оценкам — около 3-5 тыс ювелирных мастерских + 1-2 тыс часовых. Большинство — совсем микро (1-2 мастера), не готовы платить за SaaS",
+      "sources": [
+        "uvelir.info/news/analiticheskij-obzor",
+        "tebiz.ru/mi/rynok-yuvelirnykh-izdelij-v-rossii"
+      ],
+      "passes_5k_threshold": false,
+      "note": "На грани / ниже порога. Плюс большая часть — микро-мастерские с мастером-одиночкой, низкий WTP"
+    },
+    "seo_audit": {
+      "difficulty": "hard",
+      "organic_strength_top_competitor": "HelloClient и RemOnline — сильнейший SEO",
+      "long_tail_opportunity": false,
+      "long_tail_example": "'промастер альтернатива' — низкочастотник",
+      "notes": "Плотный топ — 4+ конкурента в первых позициях"
+    },
+    "data_age_months": 2
+  },
+  "market": "ru",
+  "currency": "RUB"
+}

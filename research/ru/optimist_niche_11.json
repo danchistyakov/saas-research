@@ -1,0 +1,49 @@
+{
+  "niche_id": "niche_11",
+  "niche_name": "Синхронизация остатков Etsy / Shopify / eBay для handmade-продавцов (EN)",
+  "evaluator": "optimist",
+  "overall_score": 6.7,
+  "market_potential": {
+    "mrr_100k_achievable": true,
+    "reasoning": "22 продавца × $50 = 100k RUB MRR. Handmade-селлеров на Etsy 5M+, на Shopify ещё 2M+. Craftybase делает $20-50k, CedCommerce $50-100k — потолок выше. Shopify App Store + Etsy — готовые маркетплейсы дистрибуции. Upside: App Store ранжирование по 'inventory sync' = постоянный органический трафик без CAC.",
+    "timeline_months": 13
+  },
+  "competitive_window": {
+    "score": 7,
+    "reasoning": "Craftybase — ориентирован на себестоимость, не на sync. QuickSync и shopUpz — простые, но без AI/автоматизации. Окно: real-time sync (текущие решения работают с задержкой), автоматическая дедупликация старых listing'ов Etsy (реальная боль клиентов), mobile-приложение для handmade-продавцов на ярмарках. Handmade-ниша более лояльна, чем general ecommerce."
+  },
+  "monetization_speed": {
+    "score": 7,
+    "first_paying_customer_weeks": 10,
+    "reasoning": "Shopify App Store — трафик сам приходит к топовым приложениям. При правильном ASO (keywords, screenshots, отзывы) первые клиенты из App Store за 2-3 недели. Etsy-группы в Facebook (100k+ members) — готовая аудитория. MVP 10 недель (включая App Store approval)."
+  },
+  "tech_fit": {
+    "score": 7,
+    "reasoning": "Python + Shopify API (GraphQL), Etsy API v3, eBay Trading API. JS dashboard внутри Shopify Embedded App (React + Polaris). Сложность: Shopify embedded app требует OAuth, billing API, webhook handlers — но всё документировано. Shopify App Store review = 1-3 недели."
+  },
+  "upside_scenario": {
+    "conversion_rate": 0.02,
+    "monthly_new_clients": 5,
+    "ltv_cac_ratio": 3.4,
+    "reasoning": "Handmade-продавцы лояльны, churn низкий. LTV $50 × 20 мес = 62 500 руб. CAC через органику App Store = 3 000 руб. LTV/CAC = 20x (если попадаешь в топ). Платная реклама в Google только для brand-keywords. Shopify Partner Program даёт дополнительные выходы."
+  },
+  "organic_growth": {
+    "score": 9,
+    "channels": [
+      "Shopify App Store ASO",
+      "Etsy Facebook-группы (100k+)",
+      "r/Etsy, r/handmade на Reddit",
+      "YouTube-кейсы handmade-продавцов"
+    ],
+    "reasoning": "Shopify App Store — лучший органический канал для e-commerce SaaS. Handmade-коммьюнити очень плотное: Facebook-группы, Reddit, Discord. Индие-фаундеры (Sumtracker, Trunk) построили тут бизнес полностью на органике. CAC может быть 500-2000 руб."
+  },
+  "top_opportunities": [
+    "Shopify App Store как основной канал дистрибуции — низкий CAC при правильном ASO",
+    "Real-time sync через webhook vs 15-мин polling у конкурентов — техническое отличие",
+    "Автоматическая очистка старых Etsy-listing'ов — реальная боль из voice of customer",
+    "Partner Program с Shopify — доступ к дополнительным клиентам"
+  ],
+  "recommendation": "CONDITIONAL",
+  "confidence": "LOW",
+  "market": "ru"
+}

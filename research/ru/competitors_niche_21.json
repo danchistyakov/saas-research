@@ -1,0 +1,149 @@
+{
+  "niche_id": "niche_21",
+  "competitors": {
+    "list": [
+      {
+        "name": "Alisa TMS",
+        "url": "https://alisatm.com/",
+        "type": "indie/bootstrapped (монополист-вертикаль РУ)",
+        "estimated_mrr_range": "1-3M руб",
+        "ad_channels": [
+          "SEO (топ-1 Яндекс)",
+          "органика"
+        ],
+        "is_active": true,
+        "last_activity": "2025",
+        "organic_strength": "сильный — SEO-монополист",
+        "ads_confirmed": false,
+        "ads_source": "Директ не подтверждён, живёт на SEO"
+      },
+      {
+        "name": "PerstPro TMS",
+        "url": "https://perst.pro/",
+        "type": "indie/bootstrapped",
+        "estimated_mrr_range": "100-500k руб",
+        "ad_channels": [
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2024-2025",
+        "organic_strength": "средний",
+        "ads_confirmed": false,
+        "ads_source": null
+      },
+      {
+        "name": "CRM4YOU Translator",
+        "url": "https://www.crm4you.ru/translator/",
+        "type": "indie/bootstrapped (вертикаль на универсальной CRM)",
+        "estimated_mrr_range": "n/a (малая выручка)",
+        "ad_channels": [
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "unknown",
+        "organic_strength": "слабый",
+        "ads_confirmed": false,
+        "ads_source": null
+      },
+      {
+        "name": "USU",
+        "url": "https://www.usu.kz/programma_dlya_buro_perevodov.php",
+        "type": "универсальный SaaS с отраслевыми конфигурациями (КЗ)",
+        "estimated_mrr_range": "n/a",
+        "ad_channels": [
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "unknown",
+        "organic_strength": "средний",
+        "ads_confirmed": false,
+        "ads_source": null
+      }
+    ],
+    "top_keywords": [
+      {
+        "query": "crm для бюро переводов",
+        "intent": "transactional",
+        "cpc_native": 130,
+        "search_volume": 500,
+        "cpc_google_native": 90
+      },
+      {
+        "query": "программа для агентства переводов",
+        "intent": "transactional",
+        "cpc_native": 110,
+        "search_volume": 400,
+        "cpc_google_native": 70
+      },
+      {
+        "query": "как автоматизировать бюро переводов",
+        "intent": "informational",
+        "cpc_native": 50,
+        "search_volume": 200,
+        "cpc_google_native": 30
+      },
+      {
+        "query": "alisa tms альтернатива",
+        "intent": "brand-alternative",
+        "cpc_native": 140,
+        "search_volume": 100,
+        "cpc_google_native": 90
+      }
+    ]
+  },
+  "validated": {
+    "data_sources_count": 2,
+    "overall_data_quality": "LOW",
+    "websearches_used": 4,
+    "red_flags": [
+      "market_ceiling: рынок бюро переводов в РФ — около 300-350 (официально) + до 800-1000 полулегальных/ИП. Даже по верхней оценке ~1000-1500 агентств — в 3-5 раз ниже порога 5000 ICP.",
+      "Bootstrapped indie-конкурентов с платной рекламой Яндекс.Директ не подтверждено (<5 с подтверждённой рекламой).",
+      "Alisa TMS — SEO-монополист, существует с 2015, закрывает вертикаль полностью."
+    ],
+    "validated_cpc": {
+      "note": "CAC/LTV не считаем — рынок отсечён по потолку",
+      "avg_cpc_native": 110
+    },
+    "ecosystem_coverage": {
+      "bitrix24": {
+        "covers": false,
+        "source": "отраслевого решения под бюро переводов в Маркетплейсе не нашёл"
+      },
+      "one_c_franchise": {
+        "covers": false,
+        "source": "1С:УНФ универсальный, без вертикали"
+      },
+      "yclients": {
+        "covers": false,
+        "source": "нерелевантен"
+      },
+      "amo_other": {
+        "covers": false,
+        "source": "прямой вертикали нет"
+      },
+      "verdict": "clear",
+      "note": "Ecosystem чист, но рынок слишком узкий"
+    },
+    "market_ceiling": {
+      "estimated_icp_count_ru": 1200,
+      "estimation_method": "~350 бюро по франчайзингу + ~300 собственных сетевых бюро + оценочно 500-800 мелких ИП-бюро = верхняя граница ~1200-1500. Весь рынок переводческих услуг в РФ около 12 млрд руб/год через франшизы.",
+      "sources": [
+        "franch-home.ru/franchise/byuro-perevodov",
+        "blitz-perevod.ru/articles/obshchaia-kartina-rynka-perevodcheskih-uslug-v-rossii",
+        "vc.ru/id1524022/1770189-obzor-industrii-perevodov-v-2024-godu"
+      ],
+      "passes_5k_threshold": false,
+      "note": "FATAL: ICP в 3-5 раз ниже порога 5000. Даже при 100% охвате рынок не даст 500k MRR устойчиво при чеке 5500 руб."
+    },
+    "seo_audit": {
+      "difficulty": "hard",
+      "organic_strength_top_competitor": "Alisa TMS доминирует в SEO",
+      "long_tail_opportunity": false,
+      "long_tail_example": "'alisa tms альтернатива' — низкочастотник",
+      "notes": "Узкий рынок + сильный incumbent"
+    },
+    "data_age_months": 3
+  },
+  "market": "ru",
+  "currency": "RUB"
+}

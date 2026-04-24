@@ -1,0 +1,193 @@
+{
+  "niche_id": "niche_24",
+  "competitors": {
+    "list": [
+      {
+        "name": "EasyCeiling",
+        "url": "https://easyceiling.ru/",
+        "type": "vertical SaaS (boxed+cloud)",
+        "estimated_mrr_range": "1-3M руб (32 страны, 13 языков)",
+        "ad_channels": [
+          "SEO",
+          "Яндекс.Директ"
+        ],
+        "is_active": true,
+        "last_activity": "2026",
+        "organic_strength": "сильный",
+        "ads_confirmed": true,
+        "ads_source": "топ выдачи"
+      },
+      {
+        "name": "Saros Designer 2",
+        "url": "https://potolki.com/dileram/programma-dlya-potolkov/",
+        "type": "boxed software (с платной лицензией)",
+        "estimated_mrr_range": "n/a",
+        "ad_channels": [
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2025",
+        "organic_strength": "средний",
+        "ads_confirmed": false,
+        "ads_source": null
+      },
+      {
+        "name": "Ferico CRM",
+        "url": "https://crm.ferico.ru/",
+        "type": "indie/bootstrapped (монтажный бизнес с 2011)",
+        "estimated_mrr_range": "300-1M руб",
+        "ad_channels": [
+          "Яндекс.Директ",
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2025",
+        "organic_strength": "средний",
+        "ads_confirmed": true,
+        "ads_source": "активно в выдаче"
+      },
+      {
+        "name": "daocrm для натяжных потолков",
+        "url": "https://daocrm.ru/s/crm-dlja-natjazhnyh-potolkov",
+        "type": "indie с вертикальным лендингом",
+        "estimated_mrr_range": "200-800k руб",
+        "ad_channels": [
+          "Яндекс.Директ"
+        ],
+        "is_active": true,
+        "last_activity": "2025",
+        "organic_strength": "средний",
+        "ads_confirmed": true,
+        "ads_source": "активно"
+      },
+      {
+        "name": "Bitrix24 + ZENova PRO (CRM Натяжные потолки)",
+        "url": "https://www.bitrix24.ru/apps/app/zenova_pro.potolki/",
+        "type": "ecosystem (маркетплейс Bitrix24, отдельная отраслевая CRM)",
+        "estimated_mrr_range": "крупный",
+        "ad_channels": [
+          "Bitrix24 платформа"
+        ],
+        "is_active": true,
+        "last_activity": "2026",
+        "organic_strength": "enterprise",
+        "ads_confirmed": true,
+        "ads_source": "Bitrix24 доминирует"
+      },
+      {
+        "name": "d7-crm / Integrator.digital / aitek.agency",
+        "url": "multiple",
+        "type": "агентские готовые CRM под натяжные потолки (часто на amoCRM/Bitrix24)",
+        "estimated_mrr_range": "n/a",
+        "ad_channels": [
+          "Яндекс.Директ"
+        ],
+        "is_active": true,
+        "last_activity": "2025",
+        "organic_strength": "средний",
+        "ads_confirmed": true,
+        "ads_source": "все активны"
+      },
+      {
+        "name": "Потолочник Lite (мобильное приложение)",
+        "url": "https://play.google.com/store/apps/details?id=io.ceilings",
+        "type": "indie (замеры + сметы)",
+        "estimated_mrr_range": "<100k руб",
+        "ad_channels": [
+          "Google Play ASO"
+        ],
+        "is_active": true,
+        "last_activity": "2025",
+        "organic_strength": "слабый",
+        "ads_confirmed": false,
+        "ads_source": null
+      }
+    ],
+    "top_keywords": [
+      {
+        "query": "программа для натяжных потолков",
+        "intent": "transactional",
+        "cpc_native": 130,
+        "search_volume": 800,
+        "cpc_google_native": 90
+      },
+      {
+        "query": "учёт заказов натяжные потолки",
+        "intent": "transactional",
+        "cpc_native": 110,
+        "search_volume": 300,
+        "cpc_google_native": 70
+      },
+      {
+        "query": "easyceiling альтернатива",
+        "intent": "brand-alternative",
+        "cpc_native": 150,
+        "search_volume": 100,
+        "cpc_google_native": 100
+      },
+      {
+        "query": "приложение для замерщика натяжных потолков",
+        "intent": "informational",
+        "cpc_native": 90,
+        "search_volume": 200,
+        "cpc_google_native": 60
+      }
+    ]
+  },
+  "validated": {
+    "data_sources_count": 3,
+    "overall_data_quality": "MEDIUM",
+    "websearches_used": 4,
+    "red_flags": [
+      "Bitrix24 имеет отраслевое решение в маркетплейсе (ZENova PRO 'CRM Натяжные ПОТОЛКИ') — auto-reject по CLAUDE.md",
+      "5+ indie/mid-market SaaS активно рекламируются в вертикали (EasyCeiling, Ferico, daocrm, d7-crm, MegaCRM)",
+      "amoCRM + Bitrix24 через партнёров-интеграторов тоже активны (кейс Pikasso в cmdf5.ru)",
+      "Специализированные boxed-программы (Saros, NewMatRos, K-раскрой) + мобильные приложения (Потолочник Lite) дополнительно насыщают рынок",
+      "Пробиться можно только в очень узкий сегмент 'рабочая тетрадь бригады', но рынок уже тестировал это Потолочником Lite"
+    ],
+    "validated_cpc": {
+      "note": "CPC в норме, но отсекаемся по ecosystem",
+      "avg_cpc_native": 120
+    },
+    "ecosystem_coverage": {
+      "bitrix24": {
+        "covers": true,
+        "source": "ZENova PRO — готовая отраслевая CRM 'Натяжные ПОТОЛКИ' в маркетплейсе Bitrix24; Integrator.digital предлагает готовую CRM от 29 900 руб"
+      },
+      "one_c_franchise": {
+        "covers": false,
+        "source": "типового 1С-решения не нашёл"
+      },
+      "yclients": {
+        "covers": false,
+        "source": "нерелевантен"
+      },
+      "amo_other": {
+        "covers": true,
+        "source": "MegaCRM/amoCRM с готовыми кейсами под натяжные потолки (cmdf5.ru Pikasso)"
+      },
+      "verdict": "blocking",
+      "note": "FATAL: Bitrix24 отраслевое решение + amoCRM готовые кейсы — сегмент соло-бригад обслуживается коробочно"
+    },
+    "market_ceiling": {
+      "estimated_icp_count_ru": 10000,
+      "estimation_method": "Рынок монтажа натяжных потолков в РФ значителен (>95% потребления — частники, тысячи бригад). Но порог платёжеспособности соло-бригад низкий — они предпочитают бесплатное ПО",
+      "sources": [
+        "research.techart.ru/report/stretch-ceiling.htm",
+        "marketing.rbc.ru/research/50096/"
+      ],
+      "passes_5k_threshold": true,
+      "note": "Рынок формально проходит, но закрыт ecosystem"
+    },
+    "seo_audit": {
+      "difficulty": "hard",
+      "organic_strength_top_competitor": "EasyCeiling + Ferico + Bitrix24 партнёры доминируют",
+      "long_tail_opportunity": false,
+      "long_tail_example": "'приложение для замерщика потолков' — уже есть Потолочник Lite",
+      "notes": "Сверхнасыщенная ниша"
+    },
+    "data_age_months": 2
+  },
+  "market": "ru",
+  "currency": "RUB"
+}

@@ -1,0 +1,178 @@
+{
+  "niche_id": "niche_22",
+  "competitors": {
+    "list": [
+      {
+        "name": "1Калькуляция CRM (crm-rpk.ru)",
+        "url": "https://crm-rpk.ru/",
+        "type": "indie/bootstrapped",
+        "estimated_mrr_range": "200-800k руб (одна из основных RU вертикалей)",
+        "ad_channels": [
+          "SEO",
+          "Яндекс.Директ (вероятно)"
+        ],
+        "is_active": true,
+        "last_activity": "2025",
+        "organic_strength": "средний — 118 готовых калькуляторов, в топе Яндекса",
+        "ads_confirmed": false,
+        "ads_source": "не подтверждено прямой выдачей Рекламы"
+      },
+      {
+        "name": "Bon Sens (ridcom.ru)",
+        "url": "https://www.ridcom.ru/projects/10/",
+        "type": "boxed software на платформе 1С:Предприятие 8 (не SaaS)",
+        "estimated_mrr_range": "n/a — лицензионные продажи",
+        "ad_channels": [
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2024",
+        "organic_strength": "средний",
+        "ads_confirmed": false,
+        "ads_source": null
+      },
+      {
+        "name": "ПланФикс.про (Planfix для рекламы)",
+        "url": "https://planfix.pro/configuration/reklama/",
+        "type": "партнёрская конфигурация универсальной CRM",
+        "estimated_mrr_range": "n/a",
+        "ad_channels": [
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2025",
+        "organic_strength": "средний",
+        "ads_confirmed": false,
+        "ads_source": null
+      },
+      {
+        "name": "Аспро.Cloud для рекламных агентств",
+        "url": "https://aspro.cloud/projects/crm-dlya-reklamnykh-agentstv/",
+        "type": "mid-market (не bootstrapped indie)",
+        "estimated_mrr_range": "большой игрок",
+        "ad_channels": [
+          "Яндекс.Директ"
+        ],
+        "is_active": true,
+        "last_activity": "2026",
+        "organic_strength": "сильный",
+        "ads_confirmed": true,
+        "ads_source": "активно в Директе"
+      },
+      {
+        "name": "OkoCRM для рекламных агентств",
+        "url": "https://okocrm.com/for/crm-for-advertising-agencies/",
+        "type": "mid-market (не bootstrapped indie)",
+        "estimated_mrr_range": "большой",
+        "ad_channels": [
+          "Яндекс.Директ"
+        ],
+        "is_active": true,
+        "last_activity": "2026",
+        "organic_strength": "сильный",
+        "ads_confirmed": true,
+        "ads_source": "активно"
+      },
+      {
+        "name": "Bitrix24 + CRM для Типографии (Karpov и Партнеры)",
+        "url": "https://www.bitrix24.ru/apps/app/karpov_i_partnery.pervoe_reshenie_dlya_tipografiy/",
+        "type": "ecosystem player (отраслевое решение в маркетплейсе Bitrix24)",
+        "estimated_mrr_range": "крупный (Bitrix24 как платформа)",
+        "ad_channels": [
+          "весь аппарат Bitrix24"
+        ],
+        "is_active": true,
+        "last_activity": "2026",
+        "organic_strength": "enterprise",
+        "ads_confirmed": true,
+        "ads_source": "Bitrix24 доминирует в Яндекс.Директ по CRM-теме"
+      }
+    ],
+    "top_keywords": [
+      {
+        "query": "программа для рекламного производства",
+        "intent": "transactional",
+        "cpc_native": 130,
+        "search_volume": 400,
+        "cpc_google_native": 90
+      },
+      {
+        "query": "расчёт вывески для менеджера",
+        "intent": "transactional",
+        "cpc_native": 110,
+        "search_volume": 300,
+        "cpc_google_native": 70
+      },
+      {
+        "query": "bon sens альтернатива",
+        "intent": "brand-alternative",
+        "cpc_native": 140,
+        "search_volume": 100,
+        "cpc_google_native": 90
+      },
+      {
+        "query": "автоматизация расчёта наружной рекламы",
+        "intent": "informational",
+        "cpc_native": 120,
+        "search_volume": 200,
+        "cpc_google_native": 80
+      }
+    ]
+  },
+  "validated": {
+    "data_sources_count": 3,
+    "overall_data_quality": "MEDIUM",
+    "websearches_used": 5,
+    "red_flags": [
+      "Bitrix24 Маркетплейс закрывает нишу: CRM для рекламного агентства + CRM для Типографии (Karpov и Партнеры). Отраслевые модули активны и поддерживаются.",
+      "Mid-market доминирует: Аспро.Cloud и OkoCRM активно рекламируются в Директе под рекламные агентства — это НЕ bootstrapped indie.",
+      "Боootstrapped indie-конкурентов <5: crm-rpk.ru (1Калькуляция), Planfix.pro — это фактически 2 подходящих. Bon Sens — boxed на 1С, не SaaS.",
+      "Рынок фрагментирован, но боль уже закрыта enterprise-решениями + вертикалями Bitrix24."
+    ],
+    "validated_cpc": {
+      "note": "Не критично — отсечка идёт по ecosystem + <5 indie",
+      "avg_cpc_native": 125
+    },
+    "ecosystem_coverage": {
+      "bitrix24": {
+        "covers": true,
+        "source": "CRM для Типографии от Karpov и Партнеры в маркетплейсе Bitrix24 + CRM для рекламного агентства от Автоматизаторы — оба активны"
+      },
+      "one_c_franchise": {
+        "covers": true,
+        "source": "Bon Sens на платформе 1С:Предприятие 8 — типовое решение для РПК через франчайзи"
+      },
+      "yclients": {
+        "covers": false,
+        "source": "нерелевантен"
+      },
+      "amo_other": {
+        "covers": false,
+        "source": "прямой вертикали нет, но Мегаплан и Аспро закрывают универсально"
+      },
+      "verdict": "blocking",
+      "note": "FATAL: Bitrix24 + 1С покрывают вертикаль готовыми коробочными решениями"
+    },
+    "market_ceiling": {
+      "estimated_icp_count_ru": 8000,
+      "estimation_method": "По данным signbusiness.ru и РАМУ — малых РПК в РФ 5-10 тыс. Почти 50% из 2023 Publish-опроса — компании с оборотом до 20М руб/год",
+      "sources": [
+        "publish.ru/articles/202401_20014840",
+        "tadviser.ru/index.php/Статья:Реклама_(рынок_России)",
+        "signbusiness.ru/companies/"
+      ],
+      "passes_5k_threshold": true,
+      "note": "Рынок формально достаточен, но уже обслужен"
+    },
+    "seo_audit": {
+      "difficulty": "hard",
+      "organic_strength_top_competitor": "Аспро, OkoCRM, Bitrix24 — сильная SEO-база",
+      "long_tail_opportunity": false,
+      "long_tail_example": "'bon sens альтернатива' — низкочастотник",
+      "notes": "В топ-10 — mid-market + Bitrix24 приложения, пробиться будет сложно"
+    },
+    "data_age_months": 2
+  },
+  "market": "ru",
+  "currency": "RUB"
+}

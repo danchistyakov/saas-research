@@ -1,0 +1,49 @@
+{
+  "niche_id": "niche_07",
+  "niche_name": "Еженедельные отчёты по рекламе для digital-агентств",
+  "evaluator": "optimist",
+  "overall_score": 6.8,
+  "market_potential": {
+    "mrr_100k_achievable": true,
+    "reasoning": "25 агентств × 4000 руб = 100k MRR. В РФ 3000+ perf-агентств, из них 1000+ малых (2-10 клиентов) — целевая. DataFan делает 300-800k MRR в той же нише, значит потолок достижим. Чек можно поднять до 6000-8000 руб за white-label версию для клиентов агентства.",
+    "timeline_months": 14
+  },
+  "competitive_window": {
+    "score": 7,
+    "reasoning": "Roistat и Click.ru дорогие и громоздкие — малые агентства не могут их позволить. DataFan ориентирован на smm, не на performance. Окно: простой, красивый еженедельный PDF/white-label отчёт с минимальным onboarding (15 минут) и ценой в 3-4 раза дешевле Roistat. Report Master от Яндекса — только Директ, не объединяет с Meta/VK/Ozon Ads."
+  },
+  "monetization_speed": {
+    "score": 6,
+    "first_paying_customer_weeks": 10,
+    "reasoning": "B2B цикл 2-3 недели, но агентства 'горят' каждый понедельник — демо легко продать. Точки входа: чаты CPA.RU, AD Top, LinkedIn агентств, конференции CyberMarketing. MVP за 8 недель (API Яндекс.Директ, VK Ads, Meta — все есть). Первые 5 клиентов — через личные связи и cold email."
+  },
+  "tech_fit": {
+    "score": 8,
+    "reasoning": "Python + pandas для агрегации, ReportLab/WeasyPrint для PDF, JS-дашборд на React/Vue. API: Яндекс.Директ (OAuth), VK Ads, Meta Graph. Основная сложность — многоканальная атрибуция, но MVP работает и без неё. Готовый AI-layer: GPT-генерация 'инсайтов' к отчёту — мощный дифференциатор."
+  },
+  "upside_scenario": {
+    "conversion_rate": 0.015,
+    "monthly_new_clients": 5,
+    "ltv_cac_ratio": 3.6,
+    "reasoning": "357 кликов × 1.5% = 5 клиентов/мес. LTV агентства высокий (низкий churn) = 4000 × 18 мес = 72 000 руб. CAC = 10 000 руб. LTV/CAC = 7.2. При чеке 6000 руб (white-label) LTV = 108 000, ratio = 10x."
+  },
+  "organic_growth": {
+    "score": 7,
+    "channels": [
+      "LinkedIn outreach владельцев агентств",
+      "VC.ru кейсы",
+      "Telegram-чаты ppc-специалистов",
+      "Ppc.world и Cossa публикации"
+    ],
+    "reasoning": "Рынок компактный, все знают всех. Достаточно 3-5 хороших кейсов на VC.ru и выступления на CyberMarketing чтобы получить входящие. Сарафан среди агентств сильный — один клиент рекомендует 2-3."
+  },
+  "top_opportunities": [
+    "AI-инсайты в отчётах (GPT комментирует тренды) — фича которой нет ни у кого",
+    "White-label для клиентов агентства — апсейл +50%",
+    "Интеграция с Telegram-ботом: отчёты и алерты падения CTR/ROI",
+    "Фокус на российские площадки (Яндекс, VK, Ozon Ads) — западные сервисы их не поддерживают"
+  ],
+  "recommendation": "CONDITIONAL",
+  "confidence": "MEDIUM",
+  "market": "ru"
+}

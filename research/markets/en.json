@@ -1,0 +1,44 @@
+{
+  "_doc": "EN-рынок: глобальный англоязычный SMB/indie/creator economy (US/UK/CA/AU/EU-en). Валюта USD. Поиск — Google Ads/Ahrefs/SimilarWeb, источники — Reddit/IH/PH/X. Ecosystem-блокеры — Notion/Airtable/Monday/HubSpot/Zapier и крупные VC-SaaS. Читается вместе с research/config.shared.json.",
+  "market": "en",
+  "currency": "USD",
+  "currency_symbol": "$",
+  "thresholds": {
+    "min_avg_check": 39,
+    "min_icp_count": 50000,
+    "narrow_icp": 200000,
+    "max_cpc": 2.50,
+    "min_search_volume": 1000
+  },
+  "funnel": {
+    "monthly_budget": 550
+  },
+  "search": {
+    "language": "en",
+    "volume_tool": "Google Keyword Planner / Ahrefs snippets / SEMrush snippets",
+    "volume_fallbacks": ["Google Trends", "количество advertisers в Google Ads", "количество результатов в поиске"],
+    "ads_platforms": ["Google Ads", "Meta Ads", "Reddit Ads", "X Ads", "LinkedIn Ads"],
+    "cpc_primary": "google"
+  },
+  "ecosystem_blockers": {
+    "_doc": "Игроки, чьи templates/apps/integrations закрывают боль в EN-SMB. Также VC-backed вертикальные SaaS с DR 60+. Если хоть один покрывает — verdict=blocking.",
+    "list": [
+      {"name": "Notion", "coverage": "Templates marketplace, AI-native workspace"},
+      {"name": "Airtable", "coverage": "Templates + automations, доминирует в db-workflow"},
+      {"name": "Monday.com", "coverage": "Vertical templates, work-OS для SMB"},
+      {"name": "HubSpot", "coverage": "Free CRM + marketing/sales hub, покрывает весь SMB"},
+      {"name": "Zapier / Make", "coverage": "No-code automation — замена узких integration-SaaS"},
+      {"name": "ClickUp / Asana", "coverage": "PM для команд, templates"},
+      {"name": "Google Workspace", "coverage": "Docs/Sheets/Drive — базовый offiffice layer бесплатно"},
+      {"name": "Microsoft 365 / Power Platform", "coverage": "SMB-office + low-code автоматизация"}
+    ]
+  },
+  "marketplace_dependency_blockers": ["Shopify", "Etsy", "eBay", "Amazon", "Meta/Instagram", "Twitter/X", "Slack app directory", "Chrome Web Store (single-platform)", "Stripe apps", "Notion integrations only"],
+  "payment_rails": ["Stripe (через US LLC / партнёра)", "Paddle (merchant of record)", "Lemon Squeezy", "Payoneer", "Gumroad (для creator-продуктов)"],
+  "legal_blockers": ["HIPAA (медицина/PHI)", "PCI-DSS (финансы)", "COPPA (работа с детьми <13)", "SOC2-required segments", "данные US-граждан под CCPA-высокой категорией"],
+  "customer_voice_sources": {
+    "priority_1": ["reddit.com (r/SaaS, r/Entrepreneur, r/indiehackers, вертикальные сабы)", "indiehackers.com", "producthunt.com comments", "X/Twitter threads by competitor-name"],
+    "priority_2": ["g2.com reviews", "capterra.com reviews", "trustpilot.com", "news.ycombinator.com (HN)"],
+    "priority_3": ["YouTube комментарии под обзорами продукта", "Discord communities (при наличии)"]
+  }
+}

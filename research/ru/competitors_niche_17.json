@@ -1,0 +1,137 @@
+{
+  "niche_id": "niche_17",
+  "name": "CRM для частного автопроката (3–15 авто)",
+  "competitors": {
+    "list": [
+      {
+        "name": "RentProg",
+        "url": "https://rentprog.ru/",
+        "type": "indie/bootstrapped",
+        "estimated_mrr_range": "1-3M руб",
+        "ad_channels": [
+          "Яндекс.Директ",
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2026",
+        "organic_strength": "сильный",
+        "ads_confirmed": true,
+        "ads_source": "реклама по запросам программа для автопроката"
+      },
+      {
+        "name": "АрендаSoft",
+        "url": "https://arendasoft.ru/",
+        "type": "indie/bootstrapped",
+        "estimated_mrr_range": "500k-2M руб",
+        "ad_channels": [
+          "Яндекс.Директ",
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2025",
+        "organic_strength": "средний",
+        "ads_confirmed": true
+      },
+      {
+        "name": "AVIRENT CRM",
+        "url": "https://avirent.ru/",
+        "type": "indie/bootstrapped",
+        "estimated_mrr_range": "100-500k руб",
+        "ad_channels": [
+          "Яндекс.Директ"
+        ],
+        "is_active": true,
+        "last_activity": "2025",
+        "organic_strength": "средний",
+        "ads_confirmed": true
+      },
+      {
+        "name": "WS. Автопрокат (WFSys)",
+        "url": "https://wfsys.ru/carrent/",
+        "type": "indie/bootstrapped",
+        "estimated_mrr_range": "неизвестно",
+        "ad_channels": [
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2025",
+        "organic_strength": "слабый",
+        "ads_confirmed": false
+      },
+      {
+        "name": "Fleet Manager",
+        "url": "https://fleet-manager.ru/",
+        "type": "indie/bootstrapped",
+        "estimated_mrr_range": "неизвестно",
+        "ad_channels": [
+          "Яндекс.Директ"
+        ],
+        "is_active": true,
+        "last_activity": "2025",
+        "organic_strength": "слабый",
+        "ads_confirmed": true
+      },
+      {
+        "name": "PSoft",
+        "url": "https://psoft.pro/",
+        "type": "indie/bootstrapped",
+        "estimated_mrr_range": "неизвестно",
+        "ad_channels": [
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2025",
+        "organic_strength": "слабый",
+        "ads_confirmed": false
+      }
+    ],
+    "top_keywords": [
+      {
+        "query": "программа для автопроката",
+        "intent": "transactional",
+        "cpc_native": 105,
+        "search_volume": 900,
+        "cpc_google_native": 75
+      },
+      {
+        "query": "crm для аренды авто",
+        "intent": "comparison",
+        "cpc_native": 120,
+        "search_volume": 400,
+        "cpc_google_native": 85
+      },
+      {
+        "query": "rentprog альтернатива",
+        "intent": "brand-alternative",
+        "cpc_native": 140,
+        "search_volume": 150,
+        "cpc_google_native": 100
+      },
+      {
+        "query": "учет штрафов арендатора автопрокат",
+        "intent": "informational",
+        "cpc_native": 85,
+        "search_volume": 250,
+        "cpc_google_native": 55
+      }
+    ],
+    "verdict": "OK",
+    "ok_reason": "5+ bootstrapped конкурентов (RentProg, АрендаSoft, AVIRENT, WFSys, Fleet Manager, PSoft). Нет enterprise-доминирования (YCLIENTS/Bitrix/1С не в этой нише). RentProg — явный лидер, но рынок не захвачен одним игроком. Чек 4500 руб проходит. CPC средний 112 руб. Специфическая боль штрафов ГИБДД — реальная дифференциация."
+  },
+  "validated": {
+    "data_sources_count": 4,
+    "overall_data_quality": "HIGH",
+    "red_flags": [
+      "RentProg уже занял лидерскую позицию — конкурировать сложно",
+      "Wordstat 1400 — средний объём, рынок относительно узкий",
+      "Автопрокат имеет юридические риски (договоры аренды, ответственность) — нужна проверка"
+    ],
+    "validated_cpc": {
+      "note": "CAC/LTV считает arbiter по этим данным",
+      "avg_cpc_native": 112
+    },
+    "data_age_months": 1
+  },
+  "market": "ru",
+  "currency": "RUB"
+}

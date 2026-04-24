@@ -1,0 +1,152 @@
+{
+  "niche_id": "niche_19",
+  "name": "Расчёт и смета для производителя ПВХ-окон и монтажной бригады",
+  "competitors": {
+    "list": [
+      {
+        "name": "SuperOkna",
+        "url": "https://www.superokna.ru/",
+        "type": "boxed/mid-market (не SaaS, дорогая коробка)",
+        "estimated_mrr_range": "крупный",
+        "ad_channels": [
+          "Яндекс.Директ",
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2026",
+        "organic_strength": "сильный",
+        "ads_confirmed": true,
+        "ads_source": "реклама по запросам программа для расчета окон"
+      },
+      {
+        "name": "Optima WIN (Altec)",
+        "url": "https://altec.ru/products/programma_rascheta_okon/",
+        "type": "boxed/mid-market",
+        "estimated_mrr_range": "крупный (23-37k единоразово)",
+        "ad_channels": [
+          "Яндекс.Директ",
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2026",
+        "organic_strength": "сильный",
+        "ads_confirmed": true
+      },
+      {
+        "name": "altAwin",
+        "url": "https://www.altawin.ru/",
+        "type": "enterprise (323k+ руб — VC-flag)",
+        "estimated_mrr_range": "крупный",
+        "ad_channels": [
+          "Яндекс.Директ"
+        ],
+        "is_active": true,
+        "last_activity": "2026",
+        "organic_strength": "сильный",
+        "ads_confirmed": true
+      },
+      {
+        "name": "Окна.NET",
+        "url": "https://www.softportal.com/software-24405-oknanet.html",
+        "type": "indie/freeware (legacy desktop)",
+        "estimated_mrr_range": "<100k руб",
+        "ad_channels": [
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2024",
+        "organic_strength": "слабый",
+        "ads_confirmed": false
+      },
+      {
+        "name": "Planado (окна)",
+        "url": "https://planado.ru/industries/windows",
+        "type": "indie/bootstrapped (только FSM — не калькулятор)",
+        "estimated_mrr_range": "1-3M руб",
+        "ad_channels": [
+          "Яндекс.Директ",
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2026",
+        "organic_strength": "сильный",
+        "ads_confirmed": true
+      },
+      {
+        "name": "Profstroy",
+        "url": "https://profstroy.ru/",
+        "type": "boxed/mid-market",
+        "estimated_mrr_range": "неизвестно",
+        "ad_channels": [
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2025",
+        "organic_strength": "средний",
+        "ads_confirmed": false
+      },
+      {
+        "name": "СтанПроф - окна",
+        "url": "https://stan-prof.ru/catalog/Programma_dlya_rascheta_okon/",
+        "type": "indie/freeware (desktop)",
+        "estimated_mrr_range": "<100k руб",
+        "ad_channels": [
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2025",
+        "organic_strength": "слабый",
+        "ads_confirmed": false
+      }
+    ],
+    "top_keywords": [
+      {
+        "query": "программа для расчета окон пвх",
+        "intent": "transactional",
+        "cpc_native": 110,
+        "search_volume": 700,
+        "cpc_google_native": 80
+      },
+      {
+        "query": "калькулятор окон для дилера",
+        "intent": "informational",
+        "cpc_native": 85,
+        "search_volume": 250,
+        "cpc_google_native": 60
+      },
+      {
+        "query": "окна.net альтернатива",
+        "intent": "brand-alternative",
+        "cpc_native": 140,
+        "search_volume": 100,
+        "cpc_google_native": 100
+      },
+      {
+        "query": "crm для оконной компании",
+        "intent": "comparison",
+        "cpc_native": 130,
+        "search_volume": 300,
+        "cpc_google_native": 95
+      }
+    ],
+    "verdict": "REJECT",
+    "reject_reason": "Рынок фрагментирован между boxed/mid-market ERP (SuperOkna, Optima WIN 23-37k единоразово, altAwin 323k+ руб — enterprise-trigger) и freeware-legacy (Окна.NET, СтанПроф). Нет 5 bootstrapped SaaS-конкурентов с подпиской и рекламой — рынок уже освоен коробочными решениями 10+ лет назад. Planado занимает FSM-слот (монтаж), но не калькулятор окна. Дилеры ПВХ традиционно покупают лицензию у поставщика профиля (VEKA, REHAU дают софт бесплатно или со скидкой)."
+  },
+  "validated": {
+    "data_sources_count": 3,
+    "overall_data_quality": "HIGH",
+    "red_flags": [
+      "altAwin 323k+ руб = enterprise-trigger",
+      "SuperOkna, Optima WIN — boxed legacy, не SaaS модель",
+      "Поставщики профиля (VEKA/REHAU) раздают софт дилерам бесплатно — низкий WTP на подписку",
+      "Indie SaaS с подпиской <5 в нише"
+    ],
+    "validated_cpc": {
+      "note": "CAC/LTV не считаем — ниша отклонена по формальному флагу",
+      "avg_cpc_native": 116
+    },
+    "data_age_months": 1
+  },
+  "market": "ru",
+  "currency": "RUB"
+}

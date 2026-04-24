@@ -1,0 +1,196 @@
+{
+  "niche_id": "niche_27",
+  "competitors": {
+    "list": [
+      {
+        "name": "Наш Сад Рубин (Dicomp)",
+        "url": "https://www.dicomp.ru/",
+        "type": "boxed desktop software (не SaaS)",
+        "estimated_mrr_range": "n/a — лицензии",
+        "ad_channels": [
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2024",
+        "organic_strength": "сильный в SEO",
+        "note": "Это 3D-планировщик, не учёт проектов/подрядчиков — другая задача",
+        "ads_confirmed": false,
+        "ads_source": null
+      },
+      {
+        "name": "Upservice CRM для благоустройства и озеленения",
+        "url": "https://upservice.com/blagoustroystvo-ozelenenie-snegouborka",
+        "type": "mid-market bootstrapped с вертикальным лендингом",
+        "estimated_mrr_range": "1-3M руб",
+        "ad_channels": [
+          "Яндекс.Директ",
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2026",
+        "organic_strength": "сильный",
+        "ads_confirmed": true,
+        "ads_source": "активно рекламируется"
+      },
+      {
+        "name": "BV-crm.ru (Bitrix24 для ландшафтных компаний)",
+        "url": "https://bv-crm.ru/otrasli/bitriks24-dlya-landshaftnyh-kompanij/",
+        "type": "Bitrix24 партнёр с вертикальным пресетом",
+        "estimated_mrr_range": "n/a (партнёр)",
+        "ad_channels": [
+          "Яндекс.Директ",
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2026",
+        "organic_strength": "средний",
+        "ads_confirmed": true,
+        "ads_source": "активно"
+      },
+      {
+        "name": "Адена (CRM для ландшафтного дизайна на Bitrix24)",
+        "url": "https://adena24.ru/otrasli/gotovye-crm-resheniya-dlya-raznykh-otrasley-bitriks24/crm-sistema-dlya-kompaniy-po-landshaftnomu-dizaynu/",
+        "type": "Bitrix24 партнёр",
+        "estimated_mrr_range": "n/a",
+        "ad_channels": [
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2025",
+        "organic_strength": "средний",
+        "ads_confirmed": false,
+        "ads_source": null
+      },
+      {
+        "name": "Pozidis-pro CRM Ландшафт",
+        "url": "https://pozidis-pro.ru/crm_land",
+        "type": "Bitrix24-основанная партнёрская вертикаль",
+        "estimated_mrr_range": "n/a",
+        "ad_channels": [
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2025",
+        "organic_strength": "средний",
+        "ads_confirmed": false,
+        "ads_source": null
+      },
+      {
+        "name": "Inspiro для питомников и садовых центров",
+        "url": "https://www.inspiro.ru/greenlp1.html",
+        "type": "indie (соседняя ниша — питомники)",
+        "estimated_mrr_range": "n/a",
+        "ad_channels": [
+          "SEO"
+        ],
+        "is_active": true,
+        "last_activity": "2025",
+        "organic_strength": "слабый",
+        "ads_confirmed": false,
+        "ads_source": null
+      },
+      {
+        "name": "Аспро.Cloud для строительных проектов",
+        "url": "https://aspro.cloud/projects/construction/",
+        "type": "mid-market (не bootstrapped indie)",
+        "estimated_mrr_range": "большой",
+        "ad_channels": [
+          "Яндекс.Директ"
+        ],
+        "is_active": true,
+        "last_activity": "2026",
+        "organic_strength": "сильный",
+        "ads_confirmed": true,
+        "ads_source": "активно в Директе"
+      }
+    ],
+    "top_keywords": [
+      {
+        "query": "программа для ландшафтного дизайнера",
+        "intent": "transactional",
+        "cpc_native": 100,
+        "search_volume": 500,
+        "cpc_google_native": 70
+      },
+      {
+        "query": "учёт проектов ландшафтный дизайн",
+        "intent": "informational",
+        "cpc_native": 80,
+        "search_volume": 200,
+        "cpc_google_native": 55
+      },
+      {
+        "query": "смета ландшафтный дизайн",
+        "intent": "informational",
+        "cpc_native": 75,
+        "search_volume": 300,
+        "cpc_google_native": 50
+      },
+      {
+        "query": "наш сад альтернатива",
+        "intent": "brand-alternative",
+        "cpc_native": 110,
+        "search_volume": 150,
+        "cpc_google_native": 75
+      }
+    ]
+  },
+  "validated": {
+    "data_sources_count": 2,
+    "overall_data_quality": "LOW",
+    "websearches_used": 4,
+    "red_flags": [
+      "Bitrix24 занимает вертикаль через 3+ партнёра: BV-crm, Адена, Pozidis-pro — все предлагают готовые решения для ландшафтных компаний",
+      "Upservice — mid-market SaaS с вертикальным лендингом под благоустройство/озеленение, активно рекламируется",
+      "Аспро.Cloud покрывает строительные проекты включая ландшафт",
+      "Бутиковый SaaS для именно 'соло ландшафтного дизайнера' не подтверждён, но рынок прикрыт универсальными CRM и Bitrix24-партнёрами",
+      "Сезонность (только 2 сезона в год с активной работой) снижает готовность платить за подписку круглый год",
+      "Wordstat 'программа для ландшафтного дизайнера' ниже порога 1000 — низкочастотная семантика",
+      "Рынок узкий: оценочно 5-10k профильных специалистов, из которых студийных — половина"
+    ],
+    "validated_cpc": {
+      "note": "CPC в норме, но отсекаемся по ecosystem",
+      "avg_cpc_native": 90
+    },
+    "ecosystem_coverage": {
+      "bitrix24": {
+        "covers": true,
+        "source": "3 партнёра Bitrix24 (BV-crm.ru, Адена, Pozidis-pro) предлагают вертикальные CRM для ландшафтных компаний"
+      },
+      "one_c_franchise": {
+        "covers": false,
+        "source": "1С:Ландшафт не нашёл"
+      },
+      "yclients": {
+        "covers": false,
+        "source": "нерелевантен"
+      },
+      "amo_other": {
+        "covers": false,
+        "source": "прямой вертикали нет, но покрытие Аспро.Cloud"
+      },
+      "verdict": "blocking",
+      "note": "FATAL: Bitrix24 вертикаль у 3 партнёров + Upservice + Аспро.Cloud = ниша обслужена"
+    },
+    "market_ceiling": {
+      "estimated_icp_count_ru": 6000,
+      "estimation_method": "Оценочно 5-10k профильных ландшафтных дизайнеров в РФ (HH вакансий ~200-500, рынок растёт). Из них соло/ИП — ~50%",
+      "sources": [
+        "realty.rbc.ru/news/66d889b09a7947854958389f",
+        "pentaschool.ru/news/zarplata-landshaftnogo-dizajnera"
+      ],
+      "passes_5k_threshold": true,
+      "note": "На грани — узкий рынок + сезонность (2-3 месяца активного использования)"
+    },
+    "seo_audit": {
+      "difficulty": "hard",
+      "organic_strength_top_competitor": "Наш Сад / Planner5D и Realtime Landscaping — доминируют по SEO как 3D-планировщики, их аудитория пересекается с целевой",
+      "long_tail_opportunity": false,
+      "long_tail_example": "'учёт проектов ландшафтный дизайн' — недостаточный объём для окупаемости SEO",
+      "notes": "Wordstat 1100 — ниже порога для устойчивого SEO-канала"
+    },
+    "data_age_months": 2
+  },
+  "market": "ru",
+  "currency": "RUB"
+}
